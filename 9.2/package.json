@@ -1,0 +1,9 @@
+{
+  "name": "github-actions-cicd",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "echo 'Running tests...' && exit 0",
+    "build": "echo 'Building project...'"
+  }
+}
